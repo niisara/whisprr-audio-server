@@ -1,0 +1,35 @@
+{
+  "name": "whisprr-audio-server",
+  "version": "1.0.0",
+  "description": "Standalone CLI audio server with embedded FFmpeg for audio transcription",
+  "main": "index.js",
+  "bin": {
+    "whisprr": "./bin/whisprr.js"
+  },
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "audio",
+    "server",
+    "cli",
+    "ffmpeg",
+    "transcription",
+    "websocket"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "commander": "^11.1.0",
+    "express": "^4.18.2",
+    "cors": "^2.8.5",
+    "socket.io": "^4.7.2",
+    "multer": "^1.4.5-lts.1",
+    "@ffmpeg-installer/ffmpeg": "^1.1.0",
+    "fluent-ffmpeg": "^2.1.2"
+  },
+  "engines": {
+    "node": ">=14.0.0"
+  },
+  "preferGlobal": true
+}
